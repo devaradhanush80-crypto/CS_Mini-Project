@@ -225,4 +225,4 @@ The project provides:
 
 ## 👨‍💻 Author
 
-**GitHub:** [kommuridheerajsai](https://github.com/kommuridheerajsai)
+**GitHub:** Devara Dhanush
