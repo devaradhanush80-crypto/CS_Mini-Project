@@ -225,4 +225,4 @@ The project provides:
 
 ## 👨‍💻 Author
 
-**GitHub:** Devara Dhanush
+** Devara Dhanush **
